@@ -1,0 +1,383 @@
+{
+ 
+ "records": [
+  {
+   "id": "Baneshwor-0",
+   "area": "Baneshwor",
+   "date": "2026-12-08",
+   "organic": 1.07,
+   "recyclable": 0.53,
+   "residual": 0.45,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-1",
+   "area": "Baneshwor",
+   "date": "2026-12-09",
+   "organic": 0.98,
+   "recyclable": 0.7,
+   "residual": 0.37,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Baneshwor-2",
+   "area": "Baneshwor",
+   "date": "2026-12-10",
+   "organic": 1.29,
+   "recyclable": 0.5,
+   "residual": 0.4,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Baneshwor-3",
+   "area": "Baneshwor",
+   "date": "2026-12-11",
+   "organic": 0.75,
+   "recyclable": 0.42,
+   "residual": 0.22,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-4",
+   "area": "Baneshwor",
+   "date": "2026-12-12",
+   "organic": 0.66,
+   "recyclable": 0.61,
+   "residual": 0.18,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-5",
+   "area": "Baneshwor",
+   "date": "2026-12-13",
+   "organic": 1.28,
+   "recyclable": 0.6,
+   "residual": 0.19,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-6",
+   "area": "Baneshwor",
+   "date": "2026-12-14",
+   "organic": 1.42,
+   "recyclable": 0.53,
+   "residual": 0.25,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Baneshwor-7",
+   "area": "Baneshwor",
+   "date": "2026-12-15",
+   "organic": 1.55,
+   "recyclable": 0.26,
+   "residual": 0.34,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-8",
+   "area": "Baneshwor",
+   "date": "2026-12-16",
+   "organic": 1.14,
+   "recyclable": 0.64,
+   "residual": 0.4,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-9",
+   "area": "Baneshwor",
+   "date": "2026-12-17",
+   "organic": 1.16,
+   "recyclable": 0.45,
+   "residual": 0.19,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Baneshwor-10",
+   "area": "Baneshwor",
+   "date": "2026-12-18",
+   "organic": 1.02,
+   "recyclable": 0.5,
+   "residual": 0.36,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Baneshwor-11",
+   "area": "Baneshwor",
+   "date": "2026-12-19",
+   "organic": 1.14,
+   "recyclable": 0.52,
+   "residual": 0.19,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-12",
+   "area": "Baneshwor",
+   "date": "2026-12-20",
+   "organic": 1.58,
+   "recyclable": 0.53,
+   "residual": 0.31,
+   "hazardous": 0
+  },
+  {
+   "id": "Baneshwor-13",
+   "area": "Baneshwor",
+   "date": "2026-12-21",
+   "organic": 1.47,
+   "recyclable": 0.39,
+   "residual": 0.29,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-0",
+   "area": "Patan",
+   "date": "2026-12-08",
+   "organic": 0.83,
+   "recyclable": 0.38,
+   "residual": 0.38,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Patan-1",
+   "area": "Patan",
+   "date": "2026-12-09",
+   "organic": 0.78,
+   "recyclable": 0.39,
+   "residual": 0.54,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-2",
+   "area": "Patan",
+   "date": "2026-12-10",
+   "organic": 1.12,
+   "recyclable": 0.31,
+   "residual": 0.34,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Patan-3",
+   "area": "Patan",
+   "date": "2026-12-11",
+   "organic": 0.8,
+   "recyclable": 0.5,
+   "residual": 0.49,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-4",
+   "area": "Patan",
+   "date": "2026-12-12",
+   "organic": 0.78,
+   "recyclable": 0.55,
+   "residual": 0.17,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-5",
+   "area": "Patan",
+   "date": "2026-12-13",
+   "organic": 1.1,
+   "recyclable": 0.5,
+   "residual": 0.48,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Patan-6",
+   "area": "Patan",
+   "date": "2026-12-14",
+   "organic": 1.06,
+   "recyclable": 0.3,
+   "residual": 0.28,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Patan-7",
+   "area": "Patan",
+   "date": "2026-12-15",
+   "organic": 1.3,
+   "recyclable": 0.63,
+   "residual": 0.26,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-8",
+   "area": "Patan",
+   "date": "2026-12-16",
+   "organic": 1.06,
+   "recyclable": 0.47,
+   "residual": 0.23,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-9",
+   "area": "Patan",
+   "date": "2026-12-17",
+   "organic": 1.51,
+   "recyclable": 0.2,
+   "residual": 0.27,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-10",
+   "area": "Patan",
+   "date": "2026-12-18",
+   "organic": 0.78,
+   "recyclable": 0.6,
+   "residual": 0.38,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-11",
+   "area": "Patan",
+   "date": "2026-12-19",
+   "organic": 1.22,
+   "recyclable": 0.69,
+   "residual": 0.6,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Patan-12",
+   "area": "Patan",
+   "date": "2026-12-20",
+   "organic": 0.75,
+   "recyclable": 0.66,
+   "residual": 0.55,
+   "hazardous": 0
+  },
+  {
+   "id": "Patan-13",
+   "area": "Patan",
+   "date": "2026-12-21",
+   "organic": 1.24,
+   "recyclable": 0.31,
+   "residual": 0.39,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-0",
+   "area": "Thimi",
+   "date": "2026-12-08",
+   "organic": 1.09,
+   "recyclable": 0.38,
+   "residual": 0.46,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-1",
+   "area": "Thimi",
+   "date": "2026-12-09",
+   "organic": 1.49,
+   "recyclable": 0.28,
+   "residual": 0.28,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-2",
+   "area": "Thimi",
+   "date": "2026-12-10",
+   "organic": 0.88,
+   "recyclable": 0.67,
+   "residual": 0.38,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-3",
+   "area": "Thimi",
+   "date": "2026-12-11",
+   "organic": 1.3,
+   "recyclable": 0.31,
+   "residual": 0.28,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-4",
+   "area": "Thimi",
+   "date": "2026-12-12",
+   "organic": 0.63,
+   "recyclable": 0.2,
+   "residual": 0.16,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Thimi-5",
+   "area": "Thimi",
+   "date": "2026-12-13",
+   "organic": 1.49,
+   "recyclable": 0.41,
+   "residual": 0.26,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-6",
+   "area": "Thimi",
+   "date": "2026-12-14",
+   "organic": 1.07,
+   "recyclable": 0.23,
+   "residual": 0.41,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-7",
+   "area": "Thimi",
+   "date": "2026-12-15",
+   "organic": 1.36,
+   "recyclable": 0.41,
+   "residual": 0.41,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-8",
+   "area": "Thimi",
+   "date": "2026-12-16",
+   "organic": 1.39,
+   "recyclable": 0.49,
+   "residual": 0.31,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-9",
+   "area": "Thimi",
+   "date": "2026-12-17",
+   "organic": 1.24,
+   "recyclable": 0.39,
+   "residual": 0.22,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-10",
+   "area": "Thimi",
+   "date": "2026-12-18",
+   "organic": 1.5,
+   "recyclable": 0.6,
+   "residual": 0.55,
+   "hazardous": 0.05
+  },
+  {
+   "id": "Thimi-11",
+   "area": "Thimi",
+   "date": "2026-12-19",
+   "organic": 1.13,
+   "recyclable": 0.59,
+   "residual": 0.32,
+   "hazardous": 0
+  },
+  {
+   "id": "Thimi-12",
+   "area": "Thimi",
+   "date": "2026-12-20",
+   "organic": 1.31,
+   "recyclable": 0.29,
+   "residual": 0.27,
+   "hazardous": 0.1
+  },
+  {
+   "id": "Thimi-13",
+   "area": "Thimi",
+   "date": "2026-12-21",
+   "organic": 1.09,
+   "recyclable": 0.51,
+   "residual": 0.25,
+   "hazardous": 0.1
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WasteWise: SDG 12 household waste log</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">WasteWise</a>
+  <nav aria-label="Main"><a href="#log">Records</a><a href="#add">Add entry</a><a href="#goal">SDG 12</a></nav>
+  <button id="theme" type="button">Dark mode</button>
+</header>
+<main id="top">
+  <section>
+    <h1>What’s in your bin this week?</h1>
+    <p>Track household waste in Kathmandu Valley and see how much could be composted or recycled.</p>
+    <div class="row">
+      <label>Area <select id="area"><option value="all">All areas</option></select></label>
+      <label>Unit <select id="unit"><option value="kg">Kilograms</option><option value="g">Grams</option></select></label>
+    </div>
+    <p id="status" role="status"></p>
+    <p class="big"><span id="diverted">0</span>% could stay out of landfill</p>
+    <div id="bar" aria-hidden="true"></div>
+    <ul id="legend"></ul>
+    <p id="tip"></p>
+  </section>
+  <section id="log">
+    <h2>Records</h2>
+    <div class="row">
+      <label>Sort by <select id="sort">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="heavy">Most waste first</option>
+      </select></label>
+      <label>Search <input id="search" type="search" placeholder="Area or date"></label>
+      <label class="check"><input id="starred" type="checkbox"> Starred only</label>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Star</th><th>Date</th><th>Area</th><th>Organic</th><th>Recyclable</th><th>Residual</th><th>Hazardous</th><th>Total</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="add">
+    <h2>Add an entry</h2>
+    <p>Weigh one day’s waste and enter it in kilograms. It is saved in this browser only.</p>
+    <form id="form">
+      <label>Area <input name="area" required maxlength="30" pattern=".*\S.*"></label>
+      <label>Date <input name="date" type="date" required></label>
+      <label>Organic (kg) <input name="organic" type="number" min="0" max="100" step="0.01" required></label>
+      <label>Recyclable (kg) <input name="recyclable" type="number" min="0" max="100" step="0.01" required></label>
+      <label>Residual (kg) <input name="residual" type="number" min="0" max="100" step="0.01" required></label>
+      <label>Hazardous (kg) <input name="hazardous" type="number" min="0" max="100" step="0.01" required></label>
+      <button>Save entry</button>
+    </form>
+  </section>
+  <section id="goal">
+    <h2>SDG 12: Responsible consumption and production</h2>
+    <p>Target 12.5 aims to substantially reduce waste generation by 2030 through prevention, reduction, recycling and reuse. Target 12.3 focuses on food waste.</p>
+    <p>The bundled records are made-up sample data. Replace them with your own measurements.</p>
+  </section>
+</main>
+<footer>BIT60124 Web Technology Assignment 1</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
